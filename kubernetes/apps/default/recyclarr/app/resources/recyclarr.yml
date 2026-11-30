@@ -24,38 +24,38 @@ sonarr:
     - trash_ids:
       - cddfb4e32db826151d97352b8e37c648 # x264
       assign_scores_to:
-      - name: 72dae194fc92bf828f32cde7744e51a1 # WEB-1080p
+      - trash_id: 72dae194fc92bf828f32cde7744e51a1 # WEB-1080p
         score: 2000
 
     - trash_ids:
       - 5d9fd1b1e06cd8a475462f40214b7df6 # FLUX
       assign_scores_to:
-      - name: 72dae194fc92bf828f32cde7744e51a1 # WEB-1080p
+      - trash_id: 72dae194fc92bf828f32cde7744e51a1 # WEB-1080p
         score: 100
 
     - trash_ids:
       - 834e534f103938853ffced4203b53e72 # 2.0 Stereo
       assign_scores_to:
-      - name: 72dae194fc92bf828f32cde7744e51a1 # WEB-1080p
+      - trash_id: 72dae194fc92bf828f32cde7744e51a1 # WEB-1080p
         score: 100
 
     - trash_ids:
       - 47435ece6b99a0b477caf360e79ba0bb # x265 (HD)
       - 1bef6c151fa35093015b0bfef18279e5 # 2160p
       assign_scores_to:
-      - name: 72dae194fc92bf828f32cde7744e51a1 # WEB-1080p
+      - trash_id: 72dae194fc92bf828f32cde7744e51a1 # WEB-1080p
         score: -10000
 
     - trash_ids:
       - 69aa1e159f97d860440b04cd6d590c4f # Language: Not English
       assign_scores_to:
-      - name: 72dae194fc92bf828f32cde7744e51a1 # WEB-1080p
+      - trash_id: 72dae194fc92bf828f32cde7744e51a1 # WEB-1080p
         score: -10000
 
     - trash_ids:
       - 44ccbcbc74506f208973e1463b11705f # Audio Description
       assign_scores_to:
-      - name: 72dae194fc92bf828f32cde7744e51a1 # WEB-1080p
+      - trash_id: 72dae194fc92bf828f32cde7744e51a1 # WEB-1080p
         score: -10000
 
     - trash_ids:
@@ -66,7 +66,7 @@ sonarr:
       - e1a997ddb54e3ecbfe06341ad323c458 # Obfuscated
       - 06d66ab109d4d2eddb2794d21526d140 # Retags
       assign_scores_to:
-      - name: 72dae194fc92bf828f32cde7744e51a1 # WEB-1080p
+      - trash_id: 72dae194fc92bf828f32cde7744e51a1 # WEB-1080p
 
 radarr:
   movies:
@@ -79,7 +79,7 @@ radarr:
       type: sqp-streaming
       preferred_ratio: 0
     quality_profiles:
-    - trash_id: 0896c29d74de619df168d23b98104b22 # [SQP] SQP-1 (1080p)
+    - trash_id: 0896c29d74de619df168d23b98104b22  # [SQP] SQP-1 (1080p)
       reset_unmatched_scores:
         enabled: true
       upgrade:
@@ -88,31 +88,31 @@ radarr:
     - trash_ids:
       - 2899d84dc9372de3408e6d8cc18e9666 # x264
       assign_scores_to:
-      - name: 0896c29d74de619df168d23b98104b22 # SQP-1
+      - trash_id: 0896c29d74de619df168d23b98104b22 # SQP-1
         score: 5000
 
     - trash_ids:
       - 89dac1be53d5268a7e10a19d3c896826 # 2.0 Stereo
       assign_scores_to:
-      - name: 0896c29d74de619df168d23b98104b22 # SQP-1
+      - trash_id: 0896c29d74de619df168d23b98104b22 # SQP-1
         score: 100
 
     - trash_ids:
       - 127bdbadcf3e4463a8c707759fbaad75 # Audio Description
       assign_scores_to:
-      - name: 0896c29d74de619df168d23b98104b22 # SQP-1
+      - trash_id: 0896c29d74de619df168d23b98104b22 # SQP-1
         score: -10000
 
     - trash_ids:
       - fb392fb0d61a010ae38e49ceaa24a1ef # 2160p
       assign_scores_to:
-      - name: 0896c29d74de619df168d23b98104b22 # SQP-1
+      - trash_id: 0896c29d74de619df168d23b98104b22 # SQP-1
         score: -2000
 
     - trash_ids:
       - 0dc8aec3bd1c47cd6c40c46ecd27e846 # Language: Not English
       assign_scores_to:
-      - name: 0896c29d74de619df168d23b98104b22 # SQP-1
+      - trash_id: 0896c29d74de619df168d23b98104b22 # SQP-1
         score: -10000
 
     - trash_ids:
@@ -124,4 +124,4 @@ radarr:
       - 5c44f52a8714fdd79bb4d98e2673be1f # Retags
       - f537cf427b64c38c8e36298f657e4828 # Scene
       assign_scores_to:
-      - name: 0896c29d74de619df168d23b98104b22 # SQP-1
+      - trash_id: 0896c29d74de619df168d23b98104b22 # SQP-1
