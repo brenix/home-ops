@@ -17,13 +17,13 @@ spec:
     controller:
       kind: StatefulSet
     apiKey:
-      existingSecret: recyclarr-secret
+      existingSecret: recyclarr
       existingSecretKey: RECYCLARR_API_KEY
     configs:
       existingConfigMap: recyclarr-configmap
     envFrom:
       - secretRef:
-          name: recyclarr-secret
+          name: recyclarr
     persistence:
       state:
         storageClass: ceph-block
