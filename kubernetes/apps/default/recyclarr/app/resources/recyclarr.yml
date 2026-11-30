@@ -80,7 +80,6 @@ radarr:
       preferred_ratio: 0
     quality_profiles:
     - trash_id: 0896c29d74de619df168d23b98104b22 # [SQP] SQP-1 (1080p)
-      name: SQP-1 (1080p)
       reset_unmatched_scores:
         enabled: true
       upgrade:
