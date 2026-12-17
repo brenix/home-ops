@@ -79,7 +79,7 @@ spec:
           nginx:
             image:
               repository: ghcr.io/nginx/nginx-unprivileged
-              tag: 1.31.11-alpine@sha256:dacbd20d5702e673b2184f6c09daad047f6604e6fe0e3d2a2f3a5277e2afadf3
+              tag: 1.31.11-alpine@sha256:8f7dde828ae92704e384f0d03d15aad4e5aac6b21240b06fd3e6bcc097f1873a
             resources:
               requests:
                 cpu: 100m
