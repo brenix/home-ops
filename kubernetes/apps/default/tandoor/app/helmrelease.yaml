@@ -38,7 +38,7 @@ spec:
           app:
             image:
               repository: ghcr.io/tandoorrecipes/recipes
-              tag: 2.7.11@sha256:d6bbc6149b44235dd4b184931c817d33efeda8dfbee6dabc7f18975cf1192b7d
+              tag: 2.7.12@sha256:03470cea97d170bd1e9ae7ef49530582f66506376839a6ca145273fc3096e9c8
             envFrom:
               - externalSecretRef:
                   identifier: tandoor
