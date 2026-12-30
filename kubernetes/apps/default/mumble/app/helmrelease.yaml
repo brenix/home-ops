@@ -17,7 +17,7 @@ spec:
           app:
             image:
               repository: ghcr.io/mumble-voip/mumble-server
-              tag: v1.6.1001@sha256:adfe96f959d8f29450a535430347efcfb9386e58fd079593cfa5e5fa875b970f
+              tag: v1.6.1069@sha256:ea328b9440327da60307881ec33e2801b5bf45aea6fe0163276ebaa49e1d4d64
             env:
               MUMBLE_ACCEPT_UNKNOWN_SETTINGS: false
               MUMBLE_VERBOSE: false
