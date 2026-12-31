@@ -17,7 +17,7 @@ spec:
           app:
             image:
               repository: ghcr.io/lemker/unifi-os-server
-              tag: v2.0.0@sha256:48714a5d728035988ee959556fc540b3fc176e9a7a2345c6aa21d4f91eb56b32
+              tag: v2.1.0@sha256:56773bfd310d1b74cc99c880d9c339b14595e9c8d8ad66d8e7f493c41f8ee109
             env:
             - name: HOST_IP
               valueFrom:
