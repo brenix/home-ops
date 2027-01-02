@@ -13,7 +13,7 @@ spec:
   values:
     image:
       repository: ghcr.io/recyclarr/recyclarr
-      tag: 9.3.0@sha256:a6fc5ce8b9597e05d525520812dfc9fad6e589929fc63de714ed3336894601eb
+      tag: 9.5.0@sha256:c792ffbd6c5c94dffa383bb057a05e9bee41be02dd4c6f060a5eaefa3f8468da
     controller:
       kind: StatefulSet
     apiKey:
